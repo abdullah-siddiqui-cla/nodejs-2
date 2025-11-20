@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Index HTML</title>
+  </head>
+  <body>
+    <h1>Todo list</h1>
+
+    <p>This is the Todo list</p>
+
+    <form method="post" action="/index.html">
+      <label>Task: </label>
+      <input type="text" placeholder="task name" name="task" />
+
+      <button type="submit">Add Task</button>
+    </form>
+
+    <div>
+      <% if (tasks.length) { %>
+        <h2>Tasks are present</h2>
+      <% } else { %>
+        <h2>There are no tasks</h2>
+      <% } %>
+
+      <% tasks.forEach((task) => { %>
+        <h3>
+          <%= task %>
+        </h3>
+      <% }) %>
+    </div>
+  </body>
+</html>
